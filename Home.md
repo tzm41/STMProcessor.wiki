@@ -1,3 +1,4 @@
 Welcome to the STMProcessor wiki!
 
-Usage: change file path parameter in process.py.
+# Usage:
+Now just use the GUI. To use it for what it was before, choose "Open..." and select "Plain old process function".
